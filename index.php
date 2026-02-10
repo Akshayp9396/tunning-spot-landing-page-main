@@ -159,7 +159,7 @@ if (!isset($_SESSION['csrf_token'])) {
     </div>
     <div class="about-chatbot-content from-right">
       <h2 class="about-chatbot-title" data-stagger="2">
-        Meet the Chatbot That <br>
+        Meet the Chatbot That<br>
         <span class="about-chatbot-gradient">Speaks Your Business</span>
       </h2>
       <p class="about-chatbot-desc" data-stagger="3">
@@ -173,7 +173,7 @@ if (!isset($_SESSION['csrf_token'])) {
         More than a chatbot, this is your AI-powered workforce. Easily integrate it into any website, application, or internal system to reduce operational costs, provide exceptional 24/7 support, and build a smarter, 
         more connected business ecosystem.
       </p>
-      <!-- <a href="#learn-more" class="about-chatbot-btn" data-stagger="4">Learn More</a> -->
+
     </div>
   </div>
 </section>
